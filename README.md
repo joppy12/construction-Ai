@@ -2,7 +2,7 @@
 
 A practical, credit-efficient AI workflow and prompt framework designed to streamline video production and visual communication in the Korean Architecture, Engineering, and Construction (AEC) industry.
 
-## Overview
+## Overview 
 Construction and urban redevelopment projects require frequent visual briefings for design changes and stakeholder communication. Traditional video production is costly and slow, while naive generative AI usage quickly exhausts API and platform credits.
 
 This repository provides structured prompt templates and pre-production workflows to:
